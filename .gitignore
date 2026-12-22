@@ -1,0 +1,5 @@
+data/cat_*.json
+data/catalog.json
+data/cities15000.zip
+data/ne_110m_land.geojson
+__pycache__/
